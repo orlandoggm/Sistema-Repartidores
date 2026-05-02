@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Sistema Repartidores")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e33c39266efbcaed28219bf9f96cfdc802d0ab8f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Sistema Repartidores")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Sistema Repartidores")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

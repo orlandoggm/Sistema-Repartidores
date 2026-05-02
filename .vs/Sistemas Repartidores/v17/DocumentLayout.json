@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\C#\\Sistemas Repartidores\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7BDC006D-D1A2-43AD-AF44-9222C454B142}|Interfaz\\Sistema Repartidores.csproj|c:\\users\\user\\desktop\\c#\\sistemas repartidores\\interfaz\\plantillas\\repartidor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7BDC006D-D1A2-43AD-AF44-9222C454B142}|Interfaz\\Sistema Repartidores.csproj|solutionrelative:interfaz\\plantillas\\repartidor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{7BDC006D-D1A2-43AD-AF44-9222C454B142}|Interfaz\\Sistema Repartidores.csproj|c:\\users\\user\\desktop\\c#\\sistemas repartidores\\interfaz\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7BDC006D-D1A2-43AD-AF44-9222C454B142}|Interfaz\\Sistema Repartidores.csproj|solutionrelative:interfaz\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7BDC006D-D1A2-43AD-AF44-9222C454B142}|Interfaz\\Sistema Repartidores.csproj|c:\\users\\user\\desktop\\c#\\sistemas repartidores\\interfaz\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{7BDC006D-D1A2-43AD-AF44-9222C454B142}|Interfaz\\Sistema Repartidores.csproj|C:\\Users\\USER\\Desktop\\C#\\Sistemas Repartidores\\interfaz\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{7BDC006D-D1A2-43AD-AF44-9222C454B142}|Interfaz\\Sistema Repartidores.csproj|solutionrelative:interfaz\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BDC006D-D1A2-43AD-AF44-9222C454B142}|Interfaz\\Sistema Repartidores.csproj|c:\\users\\user\\desktop\\c#\\sistemas repartidores\\interfaz\\plantillas\\repartidor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7BDC006D-D1A2-43AD-AF44-9222C454B142}|Interfaz\\Sistema Repartidores.csproj|solutionrelative:interfaz\\plantillas\\repartidor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7BDC006D-D1A2-43AD-AF44-9222C454B142}|Interfaz\\Sistema Repartidores.csproj|c:\\users\\user\\desktop\\c#\\sistemas repartidores\\interfaz\\plantillas\\gestor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -42,16 +42,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 6,
@@ -61,21 +53,19 @@
               "ToolTip": "C:\\Users\\USER\\Desktop\\C#\\Sistemas Repartidores\\Interfaz\\Sistema Repartidores.csproj",
               "RelativeToolTip": "Interfaz\\Sistema Repartidores.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-04-30T04:32:12.404Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-30T04:32:12.404Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Repartidor.cs",
               "DocumentMoniker": "C:\\Users\\USER\\Desktop\\C#\\Sistemas Repartidores\\Interfaz\\Plantillas\\Repartidor.cs",
               "RelativeDocumentMoniker": "Interfaz\\Plantillas\\Repartidor.cs",
               "ToolTip": "C:\\Users\\USER\\Desktop\\C#\\Sistemas Repartidores\\Interfaz\\Plantillas\\Repartidor.cs",
               "RelativeToolTip": "Interfaz\\Plantillas\\Repartidor.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wD4AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-30T03:23:31.745Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-30T03:23:31.745Z"
             },
             {
               "$type": "Document",
@@ -85,10 +75,9 @@
               "RelativeDocumentMoniker": "Interfaz\\Plantillas\\Gestor.cs",
               "ToolTip": "C:\\Users\\USER\\Desktop\\C#\\Sistemas Repartidores\\Interfaz\\Plantillas\\Gestor.cs",
               "RelativeToolTip": "Interfaz\\Plantillas\\Gestor.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-30T03:23:05.14Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-30T03:23:05.14Z"
             },
             {
               "$type": "Document",
@@ -104,13 +93,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\USER\\Desktop\\C#\\Sistemas Repartidores\\Interfaz\\Form1.cs",
               "RelativeDocumentMoniker": "Interfaz\\Form1.cs",
               "ToolTip": "C:\\Users\\USER\\Desktop\\C#\\Sistemas Repartidores\\Interfaz\\Form1.cs",
               "RelativeToolTip": "Interfaz\\Form1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAAAOMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-30T01:18:29.241Z",
               "EditorCaption": ""
@@ -124,8 +113,7 @@
               "ToolTip": "C:\\Users\\USER\\Desktop\\C#\\Sistemas Repartidores\\Interfaz\\Properties\\Resources.resx",
               "RelativeToolTip": "Interfaz\\Properties\\Resources.resx",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
-              "WhenOpened": "2026-04-30T01:03:51.884Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-30T01:03:51.884Z"
             },
             {
               "$type": "Document",
@@ -135,22 +123,28 @@
               "RelativeDocumentMoniker": "Interfaz\\Form1.Designer.cs",
               "ToolTip": "C:\\Users\\USER\\Desktop\\C#\\Sistemas Repartidores\\Interfaz\\Form1.Designer.cs",
               "RelativeToolTip": "Interfaz\\Form1.Designer.cs",
-              "ViewState": "AgIAADUFAAAAAAAAAAAgwBYAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAEoFAAAAAAAAAAAAwIYFAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-30T00:54:40.798Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-30T00:54:40.798Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\USER\\Desktop\\C#\\Sistemas Repartidores\\Interfaz\\Form1.cs",
               "RelativeDocumentMoniker": "Interfaz\\Form1.cs",
               "ToolTip": "C:\\Users\\USER\\Desktop\\C#\\Sistemas Repartidores\\Interfaz\\Form1.cs [Dise\u00F1o]",
               "RelativeToolTip": "Interfaz\\Form1.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-29T23:12:05.675Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2026-04-29T23:12:05.675Z"
             }
           ]
         }
