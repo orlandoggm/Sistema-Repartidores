@@ -1,0 +1,17 @@
+C:\Users\USER\Desktop\C#\Sistemas Repartidores\Interfaz\obj\Debug\net8.0-windows\Interfaz.Form1.resources
+C:\Users\USER\Desktop\C#\Sistemas Repartidores\Interfaz\obj\Debug\net8.0-windows\Sistema_Repartidores.Properties.Resources.resources
+C:\Users\USER\Desktop\C#\Sistemas Repartidores\Interfaz\obj\Debug\net8.0-windows\Sistema Repartidores.csproj.GenerateResource.cache
+C:\Users\USER\Desktop\C#\Sistemas Repartidores\Interfaz\obj\Debug\net8.0-windows\Sistema Repartidores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\C#\Sistemas Repartidores\Interfaz\obj\Debug\net8.0-windows\Sistema Repartidores.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\C#\Sistemas Repartidores\Interfaz\obj\Debug\net8.0-windows\Sistema Repartidores.AssemblyInfo.cs
+C:\Users\USER\Desktop\C#\Sistemas Repartidores\Interfaz\obj\Debug\net8.0-windows\Sistema Repartidores.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\C#\Sistemas Repartidores\Interfaz\bin\Debug\net8.0-windows\Sistema Repartidores.exe
+C:\Users\USER\Desktop\C#\Sistemas Repartidores\Interfaz\bin\Debug\net8.0-windows\Sistema Repartidores.deps.json
+C:\Users\USER\Desktop\C#\Sistemas Repartidores\Interfaz\bin\Debug\net8.0-windows\Sistema Repartidores.runtimeconfig.json
+C:\Users\USER\Desktop\C#\Sistemas Repartidores\Interfaz\bin\Debug\net8.0-windows\Sistema Repartidores.dll
+C:\Users\USER\Desktop\C#\Sistemas Repartidores\Interfaz\bin\Debug\net8.0-windows\Sistema Repartidores.pdb
+C:\Users\USER\Desktop\C#\Sistemas Repartidores\Interfaz\obj\Debug\net8.0-windows\Sistema Repartidores.dll
+C:\Users\USER\Desktop\C#\Sistemas Repartidores\Interfaz\obj\Debug\net8.0-windows\refint\Sistema Repartidores.dll
+C:\Users\USER\Desktop\C#\Sistemas Repartidores\Interfaz\obj\Debug\net8.0-windows\Sistema Repartidores.pdb
+C:\Users\USER\Desktop\C#\Sistemas Repartidores\Interfaz\obj\Debug\net8.0-windows\Sistema Repartidores.genruntimeconfig.cache
+C:\Users\USER\Desktop\C#\Sistemas Repartidores\Interfaz\obj\Debug\net8.0-windows\ref\Sistema Repartidores.dll
